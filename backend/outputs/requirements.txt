@@ -1,0 +1,102 @@
+**Website Purpose**  
+Create a professional, modern digital‑marketing agency website for *NEXORA DIGITAL* that showcases its services, portfolio, client success stories, and pricing, while providing a clear call‑to‑action for prospective clients to contact the agency.
+
+---
+
+### 1. Pages / Sections  
+| Page / Section | Primary Content | Key Components |
+|----------------|-----------------|----------------|
+| **Home** | Hero banner, tagline, brief intro, primary CTA (“Get a Quote”) | Full‑width hero with background image/video, animated headline, button, scroll indicator |
+| **About** | Mission, vision, team overview, agency story | Text block, team photo grid, timeline or icon list |
+| **Services** | List of services with descriptions | Service cards (icon, title, short description), optional accordion for details |
+| **Portfolio** | Showcase of completed projects | Filterable gallery (by category), modal or lightbox for project details |
+| **Testimonials** | Client quotes | Carousel or grid of testimonial cards (client photo, name, role, company, quote) |
+| **Pricing** | Service packages | Pricing tables (plan name, price, features, CTA “Choose Plan”) |
+| **Contact** | Contact form + agency contact details | Form fields (name, email, phone, message), map placeholder, social media icons |
+| **Footer** | Quick links, copyright, social icons | Navigation links, newsletter opt‑in (optional) |
+
+---
+
+### 2. Required Features  
+- **Responsive Navigation** – sticky header with logo, horizontal menu on desktop, hamburger menu on mobile.  
+- **Smooth Scrolling** – anchor links scroll smoothly to sections.  
+- **Animations** – fade‑in, slide‑up, parallax on hero, hover effects on cards.  
+- **Glassmorphism Elements** – semi‑transparent cards, overlay effects.  
+- **Dark Theme with Purple Accents** – consistent color palette across all components.  
+- **Contact Form** – client‑side validation (required fields, email format), submission to a configurable API endpoint, success/error feedback.  
+- **Portfolio Filter** – category buttons that filter projects without page reload.  
+- **Testimonial Carousel** – auto‑play with manual navigation controls.  
+- **Pricing Table Toggle** – optional monthly/annual toggle if needed.  
+- **Accessibility** – WCAG 2.1 AA compliance: semantic HTML, ARIA labels, keyboard navigation.  
+- **SEO Basics** – meta tags, Open Graph, structured data for services and reviews.  
+- **Performance** – lazy‑load images, code‑splitting, minified assets.  
+- **Analytics Integration** – placeholder for Google Analytics / other tracking scripts.  
+
+---
+
+### 3. Content Requirements  
+| Section | Content Items | Notes |
+|---------|---------------|-------|
+| **Home** | Hero headline, sub‑headline, CTA text, background media | Copy to be supplied by agency |
+| **About** | Mission statement, agency history, team bios (photo, name, role) | Photos and bios to be provided |
+| **Services** | Service name, icon, short description, optional detailed description | Icons to be supplied or chosen from icon set |
+| **Portfolio** | Project title, category, short description, tech stack, images/screenshots, link (optional) | At least 6–8 projects recommended |
+| **Testimonials** | Client name, role, company, photo, quote | Photos and quotes to be provided |
+| **Pricing** | Plan names, price (per month/year), feature list, CTA text | Pricing data to be supplied |
+| **Contact** | Phone, email, physical address (if any), social media links | Address optional – location field empty in request |
+| **Footer** | Copyright text, quick links, social icons | Social links to be supplied |
+
+---
+
+### 4. Design Requirements  
+- **Color Palette**: Dark Navy (#0A0A2A), Black (#000000), Electric Purple (#9C27B0), Violet (#7B1FA2), White (#FFFFFF).  
+- **Typography**: Elegant, modern sans‑serif (e.g., Montserrat, Poppins). Headings weight 700, body weight 400.  
+- **Layout**: Minimalist grid, generous whitespace, centered content on home hero.  
+- **Glassmorphism**: Use backdrop‑filter: blur(10px) with semi‑transparent background on cards and modals.  
+- **Purple Gradient Accents**: Linear gradient backgrounds for CTAs and section separators (e.g., from Electric Purple to Violet).  
+- **Animations**:  
+  - Hero text: typewriter or fade‑in.  
+  - Service cards: hover lift + shadow.  
+  - Portfolio items: fade‑in on load, scale on hover.  
+  - Testimonial carousel: slide transition.  
+- **Iconography**: Flat or line icons matching the color scheme.  
+- **Imagery**: High‑resolution, dark‑themed photos or illustrations.  
+
+---
+
+### 5. Responsive & Mobile Requirements  
+- **Mobile‑First Design** – base styles for <640 px, then tablet (640–1024 px), desktop (>1024 px).  
+- **Navigation** – hamburger menu on mobile, full menu on desktop.  
+- **Grid Layouts** – single column on mobile, two columns for services/portfolio, three columns on desktop.  
+- **Typography Scaling** – responsive font sizes using rem or clamp.  
+- **Touch Targets** – minimum 48 px touch area for buttons and links.  
+- **Form** – stacked fields on mobile, inline on desktop.  
+- **Images** – responsive srcset or next/image‑style lazy loading.  
+
+---
+
+### 6. Important Technical Requirements  
+- **Framework**: React (latest stable).  
+- **Routing**: React Router for SPA navigation.  
+- **State Management**: Context API for theme or form state (no external state library required).  
+- **Styling**: CSS Modules or CSS‑in‑JS (e.g., styled‑components) – choice left to developer.  
+- **Build**: Webpack or Vite with code‑splitting, tree‑shaking.  
+- **Accessibility**: ARIA roles, focus management, semantic tags.  
+- **SEO**: Server‑side rendering or static site generation (e.g., Next.js) recommended for SEO, but not mandatory.  
+- **Analytics**: Placeholder for GA/gtag script.  
+- **Form Handling**: POST to `/api/contact` (endpoint to be configured).  
+- **Hosting**: Static build deployable to Vercel, Netlify, or similar.  
+- **Version Control**: Git repository with clear commit messages.  
+
+---
+
+### 7. Open Questions / Assumptions  
+1. **Location** – No physical address provided; confirm if a location section is required.  
+2. **Blog / News** – Not requested; confirm if a blog section is needed.  
+3. **Newsletter Signup** – Not mentioned; confirm if a newsletter opt‑in should be included.  
+4. **Analytics** – Confirm which analytics platform to integrate.  
+5. **Form Endpoint** – Confirm the API endpoint and response format for the contact form.  
+6. **Icon Set** – Confirm preferred icon library or custom icons.  
+7. **Hosting Platform** – Confirm preferred hosting environment (Vercel, Netlify, etc.).  
+
+---
